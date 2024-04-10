@@ -22,7 +22,7 @@ echo '# haraka-plugin-example' > README.md
 echo "# 1.0.0 - $(date +%Y-%m-%d)" > Changes.md
 npm init
 npm install --save <npm modules your plugin requires>
-npm install --save-dev haraka-test-fixtures eslint eslint-plugin-haraka
+npm install --save-dev haraka-test-fixtures eslint @haraka/eslint-config
 ```
 
 ## config loading
@@ -31,13 +31,12 @@ Use this standard method for config loading:
 
 ```js
 exports.register = function () {
-    this.load_example_ini();
+    this.load_example_ini()
 }
 exports.load_example_ini = function () {
-    const plugin = this;
-    plugin.cfg = plugin.config.get('example.ini', function () {
-        plugin.load_example_ini();
-    });
+    this.cfg = this.config.get('example.ini', () => {
+        this.load_example_ini()
+    })
 }
 ```
 
@@ -50,66 +49,27 @@ If you have true/false booleans in your config, declare them and optionally, the
 
 ```js
 exports.load_example_ini = function () {
-    const plugin = this;
-    plugin.cfg = plugin.config.get('example.ini', {
+    this.cfg = this.config.get('example.ini', {
         booleans: [
-            '+enabled',               // plugins.cfg.main.enabled=true
-            '-disabled',              // plugins.cfg.main.disabled=false
-            '+feature_section.yes'    // plugins.cfg.feature_section.yes=true
+            '+enabled',               // this.cfg.main.enabled=true
+            '-disabled',              // this.cfg.main.disabled=false
+            '+feature_section.yes'    // this.cfg.feature_section.yes=true
         ]
     },
-    function () {
-        plugin.load_example_ini();
-    });
+    () => {
+        this.load_example_ini()
+    })
 }
 ```
 
 
 ## Lint testing with eslint
 
-We ask that you [at least mostly] use the coding style in haraka/recommended. We've made it easy by publishing an eslint plugin that imports our rules automatically. Add an `.eslintrc.yaml` file to your project dir:
-
-```yaml
-env:
-  node: true
-  es6: true
-  mocha: true
-
-plugins:
-  - haraka
-
-extends:
-  - eslint:recommended
-  - plugin:haraka/recommended
-
-rules:
-  indent: [2, 2, {"SwitchCase": 1}]
-
-root: true
-
-globals:
-  OK: true
-  CONT: true
-  DENY: true
-  DENYSOFT: true
-  DENYDISCONNECT: true
-  DENYSOFTDISCONNECT: true
-```
-
-and add these two lines in the `scripts` section of package.json:
-
-```js
-    "lint": "npx eslint *.js test",
-    "lintfix": "npx eslint --fix *.js *.js",
-```
-
-Now you can lint test with `npm run lint` and correct any lint issues automatically with `npm run lintfix`.
-
-I also add `"eslint:recommended"` to the extends section and find it helpful. You may consider it too.
+We ask that you use the coding style in [@haraka/eslint-config](https://www.npmjs.com/package/@haraka/eslint-config). We've made it easy by publishing an eslint plugin that imports our rules automatically.
 
 ### codeclimate
 
-If you want a codeclimate badge to display in your README, you'll need to specify eslint version 3 (they default to 2) in a .codeclimate.yml file. Otherwise the codeclimate import will fail:
+If you want a codeclimate badge to display in your README, you'll need to specify eslint version 8 in a .codeclimate.yml file.
 
 ```yaml
 engines: 
