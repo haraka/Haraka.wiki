@@ -2,9 +2,13 @@
 
 Before writing a new plugin, first check the [Plugin Registry](https://github.com/haraka/Haraka/blob/master/Plugins.md) to see if that plugin exists.
 
-# Nomenclature
+## Nomenclature
 
-Use the `haraka-plugin-[UNIQUE]` naming style. We're moving towards npm packaging most plugins and the `haraka-plugin` prefix is the nomenclature.
+Use the `haraka-plugin-[UNIQUE]` naming style.
+
+## Reference
+
+- the [Plugins][plugins-doc] section of [the manual](https://haraka.github.io)
 
 ## package plugin for release on npm.
 
