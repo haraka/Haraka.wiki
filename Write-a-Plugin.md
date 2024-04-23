@@ -1,4 +1,4 @@
-# Don't reinvent the wheel
+## Don't reinvent the wheel
 
 Before writing a new plugin, first check the [Plugin Registry](https://github.com/haraka/Haraka/blob/master/Plugins.md) to see if that plugin exists.
 
@@ -12,7 +12,7 @@ Use the `haraka-plugin-[UNIQUE]` naming style.
 
 ## package plugin for release on npm.
 
-Clone the [haraka-plugin-template][template].
+Clone the [haraka-plugin-template][template] and follow the instructions within.
 
 Or set up the plugin directory yourself:
 
