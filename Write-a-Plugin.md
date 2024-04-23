@@ -12,7 +12,7 @@ Use the `haraka-plugin-[UNIQUE]` naming style.
 
 ## package plugin for release on npm.
 
-Clone the [haraka-plugin-template](https://github.com/haraka/haraka-plugin-template).
+Clone the [haraka-plugin-template][template].
 
 Or set up the plugin directory yourself:
 
@@ -35,11 +35,11 @@ Use this standard method for config loading:
 
 ```js
 exports.register = function () {
-    this.load_example_ini()
+    this.load_example_cfg()
 }
-exports.load_example_ini = function () {
+exports.load_example_cfg = function () {
     this.cfg = this.config.get('example.ini', () => {
-        this.load_example_ini()
+        this.load_example_cfg()
     })
 }
 ```
@@ -52,7 +52,7 @@ exports.load_example_ini = function () {
 If you have true/false booleans in your config, declare them and optionally, their defaults as well:
 
 ```js
-exports.load_example_ini = function () {
+exports.load_example_cfg = function () {
     this.cfg = this.config.get('example.ini', {
         booleans: [
             '+enabled',               // this.cfg.main.enabled=true
@@ -61,7 +61,7 @@ exports.load_example_ini = function () {
         ]
     },
     () => {
-        this.load_example_ini()
+        this.load_example_cfg()
     })
 }
 ```
@@ -69,7 +69,7 @@ exports.load_example_ini = function () {
 
 ## Lint testing with eslint
 
-We ask that you use the coding style in [@haraka/eslint-config](https://www.npmjs.com/package/@haraka/eslint-config). We've made it easy by publishing an eslint plugin that imports our rules automatically.
+We ask that you use the coding style in [@haraka/eslint-config][eslint-config]. We've made it easy by publishing an eslint plugin that imports our rules automatically.
 
 ### codeclimate
 
@@ -87,3 +87,8 @@ ratings:
    paths:
    - "**.js"
 ```
+
+[eslint-config]: https://www.npmjs.com/package/@haraka/eslint-config
+[template]: https://github.com/haraka/haraka-plugin-template
+[plugins-doc]: https://haraka.github.io/core/Plugins
+[write-plugin]: https://github.com/haraka/Haraka/wiki/Write-a-Plugin
