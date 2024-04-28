@@ -1,12 +1,8 @@
 # Future Plans / TODO / Feature Requests
-* [x] [[Outbound Improvements]]
-- [x] Support [RFC3464](http://tools.ietf.org/html/rfc3464) in bounce messages [#1189](https://github.com/haraka/Haraka/issues/1189)
-- [ ] Decode Short URLs in data.uribl.js and test the destination URL instead
-- [x] [DKIM verifier](https://github.com/haraka/Haraka/blob/master/plugins/dkim_verify.js)
+- [ ] Decode Short URLs in uribl and test the destination URL instead
 - [ ] ditch vm.runInNewContext
 - [ ] Migrate to Stream3 streams internally [#1323](https://github.com/haraka/Haraka/issues/1323)
 - TLS
-    - [X] Don't require TLS certificate pair when acting as an SMTP client. #1324
     - [ ] add TLS DANE support [#779](https://github.com/haraka/Haraka/issues/779)
     - [ ] support for MTA-STS (Strict Transport Security) [#2070](https://github.com/haraka/Haraka/issues/2070)
     - [ ] remove plugins/tls, consolidate to tls_socket [#2062](https://github.com/haraka/Haraka/issues/2062)
@@ -20,6 +16,7 @@
 - [ ] Remove HTTP server to haraka-httpd [#2394](https://github.com/haraka/Haraka/issues/2394)
 - [ ] Fuzz based testing [#2134](https://github.com/haraka/Haraka/issues/2134)
 - [ ] Support proxy protocol v2 [#2601](https://github.com/haraka/Haraka/issues/2601)
+- [ ] Make body processing easier [#567](https://github.com/haraka/Haraka/issues/567)
 
 # Ideas / Maybe Todo
 - [ ] Use whois data to correlate ASNs to orgs [#1008](https://github.com/haraka/Haraka/issues/1008)
@@ -31,8 +28,15 @@
 
 # Feature Requests
 
-- [x] custom HELO/EHLO messages [#1532](https://github.com/haraka/Haraka/issues/1532)
 - [ ] cherry picked log levels [#1488](https://github.com/haraka/Haraka/issues/1488)
 - [ ] reduced logging and more logging consistency [#2434](/haraka/Haraka/issues/2434)
 - [ ] DKIM: sign any message with a "default" key [#1548](https://github.com/haraka/Haraka/issues/1548)
 - [ ] DNSBL: add configurable timeouts [#2436](https://github.com/haraka/Haraka/issues/2436)
+
+# Done
+
+- [x] [[Outbound Improvements]]
+- [x] Support [RFC3464](http://tools.ietf.org/html/rfc3464) in bounce messages [#1189](https://github.com/haraka/Haraka/issues/1189)
+- [x] [DKIM verifier](https://github.com/haraka/Haraka/blob/master/plugins/dkim_verify.js)
+- [x] custom HELO/EHLO messages [#1532](https://github.com/haraka/Haraka/issues/1532)
+- [X] TLS: don't require certificate pair when acting as an SMTP client. [#1324](https://github.com/haraka/Haraka/issues/1324)
