@@ -15,7 +15,7 @@ Haraka provides extensibility via a plugin architecture with built-in support fo
 * [Upgrade](Upgrade)
 * [Write a Plugin](Write-a-Plugin)
 
-# Future Plans / TODO
+# Future Plans / TODO / Feature Requests
 * [[TODO]]
 
 # Additional Resources
