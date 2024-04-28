@@ -34,6 +34,7 @@
 - [ ] DNSBL: add configurable timeouts [#2436](https://github.com/haraka/Haraka/issues/2436)
 - [ ] DSN for successfully delivered mails [#2779](https://github.com/haraka/Haraka/issues/2779)
 - [ ] SMTP BDAT support [#2859](https://github.com/haraka/Haraka/issues/2859)
+- [ ] Add attachment(s) to messages [#3026](https://github.com/haraka/Haraka/issues/3026)
 
 # Done
 
