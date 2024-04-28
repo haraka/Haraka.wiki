@@ -6,7 +6,7 @@
     - [ ] add TLS DANE support [#779](https://github.com/haraka/Haraka/issues/779)
     - [ ] support for MTA-STS (Strict Transport Security) [#2070](https://github.com/haraka/Haraka/issues/2070)
     - [ ] remove plugins/tls, consolidate to tls_socket [#2062](https://github.com/haraka/Haraka/issues/2062)
-    - [x] permit TLS cert paths to be fully qualified [#2521](https://github.com/haraka/Haraka/issues/2521)  [#46](/haraka/haraka-config/issues/46)
+    - [ ] port 465 as client [#3021](https://github.com/haraka/Haraka/issues/3021)
 - AUTH
     - [ ] Support AUTH SCRAM [#1214](/haraka/Haraka/issues/1214)
     - [ ] Support for multiple AUTH plugins [#1462](/haraka/Haraka/issues/1462)
@@ -42,3 +42,4 @@
 - [x] [DKIM verifier](https://github.com/haraka/Haraka/blob/master/plugins/dkim_verify.js)
 - [x] custom HELO/EHLO messages [#1532](https://github.com/haraka/Haraka/issues/1532)
 - [X] TLS: don't require certificate pair when acting as an SMTP client. [#1324](https://github.com/haraka/Haraka/issues/1324)
+- [x] TLS: permit cert paths to be fully qualified [#2521](https://github.com/haraka/Haraka/issues/2521), [#46](/haraka/haraka-config/issues/46)
