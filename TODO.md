@@ -7,6 +7,7 @@
     - [ ] support for MTA-STS (Strict Transport Security) [#2070](https://github.com/haraka/Haraka/issues/2070)
     - [ ] remove plugins/tls, consolidate to tls_socket [#2062](https://github.com/haraka/Haraka/issues/2062)
     - [ ] port 465 as client [#3021](https://github.com/haraka/Haraka/issues/3021)
+    - [ ] expose SNICallback to plugins [#2968](https://github.com/haraka/Haraka/issues/2968), [#3072](https://github.com/haraka/Haraka/issues/3072)
 - AUTH
     - [ ] Support AUTH SCRAM [#1214](/haraka/Haraka/issues/1214)
     - [ ] Support for multiple AUTH plugins [#1462](/haraka/Haraka/issues/1462)
