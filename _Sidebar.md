@@ -13,13 +13,8 @@ How To
 * [Test Email](Email-Testing)
 * [Write a Plugin](Write-a-Plugin)
 
-
 Future Plans / TODO
 * [[Outbound Improvements]]
-- ~~Support [RFC3464](http://tools.ietf.org/html/rfc3464) in bounce messages~~
-- Decode Short URLs in data.uribl.js and test the destination URL instead
-- ~~[DKIM verifier](https://github.com/haraka/Haraka/blob/master/plugins/dkim_verify.js)~~
-
 
 Additional Resources
 * [[FAQ / Help / Troubleshooting]]
